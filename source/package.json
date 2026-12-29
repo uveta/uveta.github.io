@@ -38,7 +38,9 @@
     "tar": "8.0.5",
     "css-what": "8.1.0",
     "parse5": "8.1.1",
-    "domutils": "4.1.2"
+    "css-select": "7.0.0",
+    "domutils": "4.1.2",
+    "cheerio-select@npm:^2.1.0": "patch:cheerio-select@npm%3A2.1.0#~/.yarn/patches/cheerio-select-npm-2.1.0-e92bc2f296.patch"
   },
   "packageManager": "yarn@4.17.1+sha512.ccbfabf7d7b6b32075088be9386fb9a2e00bb6887ef07fa56effabc890a56d53da1ccc4128d62db245fcbd3961b236d75335bdf7d5320ed6eafb7588b7ad4697"
 }
